@@ -8,7 +8,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" sizes="512x512" href="images/favicon.png">
-    <meta name="theme-color" content="#1f4d3b">
+    <meta name="theme-color" content="#102943">
 
 
     <title>代表紹介｜リベレスト社会保険労務士事務所</title>
@@ -16,7 +16,7 @@
     <meta name="description"
           content="リベレスト社会保険労務士事務所代表・馬場英行のご紹介。人を大切にする経営を、労務・人材育成・組織づくりの側面から支援しています。">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
 
     <link rel="canonical" href="https://livelestcouncil-netizen.github.io/my-homepage/representative.html">
     <meta property="og:type" content="website">
@@ -53,41 +53,38 @@
   ]
 }
 </script>
+    <link rel="stylesheet" href="pages.css">
 </head>
 
 
-<body>
+<body class="subpage representative">
 
 
 <!-- =========================
      HEADER
 ========================= -->
 
-<header class="header">
-
-    <div class="container header-inner">
-
+<header class="mast">
+    <div class="frame mast-inner">
         <a href="index.html" class="logo" aria-label="リベレスト社会保険労務士事務所 トップページ">
             <span class="logo-image-frame" aria-hidden="true">
                 <img decoding="async" src="images/liberest-logo-header.webp" class="logo-image" alt="" width="440" height="200">
             </span>
             <span class="logo-office-name">リベレスト社会保険労務士事務所</span>
         </a>
-
-
-        <nav class="nav">
-            <a href="index.html#about">私たちについて</a>
-            <a href="index.html#service">サービス</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="home-nav" hidden>メニュー</button>
+        <nav id="home-nav" aria-label="メイン">
+            <a href="organization.html">人材育成・組織づくり</a>
+            <a href="index.html#service">業務案内</a>
+            <a href="support-cases.html">支援事例</a>
+            <a href="index.html#about">事務所紹介</a>
             <a href="columns.html">コラム</a>
             <a href="first-consultation.html">初めての方へ</a>
-            <a href="representative.html">代表紹介</a>
-            <a href="index.html#office">事務所概要</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" class="nav-contact" target="_blank" rel="noopener">お問い合わせ</a>
         </nav>
-
+        <a class="inquire" href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" target="_blank" rel="noopener"><span aria-hidden="true" class="mail-icon"></span>お問い合わせ</a>
     </div>
-
 </header>
+<script src="scripts/page-menu.js"></script>
 
 
 
@@ -101,6 +98,8 @@
 <section class="representative-page-hero">
 
     <div class="container">
+            <nav class="trail" aria-label="上位ページ"><a href="index.html">ホーム</a></nav>
+
 
         <p class="section-label">
             REPRESENTATIVE
@@ -869,6 +868,10 @@
 
         </div>
 
+        <nav class="office-links" aria-label="事務所の情報">
+            <a href="representative.html">代表紹介</a>
+            <a href="index.html#office">事務所概要</a>
+        </nav>
         <a href="privacy-policy.html" class="footer-legal-link">プライバシーポリシー</a>
 
     </div>
