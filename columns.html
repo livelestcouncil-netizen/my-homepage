@@ -44,7 +44,7 @@
   ]
 }
 </script>
-    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="pages.css?v=column-search">
 </head>
 <body class="subpage columns">
 <header class="mast">
@@ -79,10 +79,36 @@
     </section>
     <section class="article-body">
         <div class="container narrow">
-            <p class="column-index-intro">採用・定着、法改正への対応、就業規則、社会保険、退職時の実務など、会社の労務管理に役立つ情報をまとめています。いま確認したい内容からお選びください。</p>
-<nav class="column-topic-nav" aria-labelledby="column-topic-title"><h2 id="column-topic-title">テーマ別に探す</h2><div class="home-column-theme-links"><a id="theme-recruitment" data-column-theme="recruitment" href="#theme-recruitment">採用・定着・組織づくり</a><a id="theme-rules" data-column-theme="rules" href="#theme-rules">就業規則・雇用契約・判例</a><a id="theme-pay" data-column-theme="pay" href="#theme-pay">賃金・社会保険</a><a id="theme-health" data-column-theme="health" href="#theme-health">健康・安全・労働時間</a><a id="theme-trouble" data-column-theme="trouble" href="#theme-trouble">退職・ハラスメント</a><a data-column-theme="all" href="columns.html">すべての記事</a></div></nav>
-<h2 id="column-list-title" class="column-results-title">すべてのコラム（新しい順）</h2>
-<p id="column-theme-status" role="status" aria-live="polite">18記事を表示しています。</p>
+            <div class="column-topic-nav" id="column-finder" hidden>
+                <form role="search" class="column-search">
+                    <label for="column-keyword">キーワードで探す</label>
+                    <div class="keyword-row">
+                        <input type="search" id="column-keyword" placeholder="例：就業規則" aria-describedby="search-scope" aria-controls="column-results">
+                        <button type="submit">検索</button>
+                    </div>
+                    <p id="search-scope">タイトル・分類・概要を検索します。複数の言葉はスペースで区切ってください。</p>
+                </form>
+                <nav aria-labelledby="column-topic-title">
+                    <h2 id="column-topic-title">テーマで絞り込む</h2>
+                    <div class="home-column-theme-links">
+                        <a data-column-theme="all" href="columns.html">すべて</a>
+                        <a id="theme-recruitment" data-column-theme="recruitment" href="#theme-recruitment">採用・定着・組織づくり</a>
+                        <a id="theme-rules" data-column-theme="rules" href="#theme-rules">就業規則・雇用契約・判例</a>
+                        <a id="theme-pay" data-column-theme="pay" href="#theme-pay">賃金・社会保険</a>
+                        <a id="theme-health" data-column-theme="health" href="#theme-health">健康・安全・労働時間</a>
+                        <a id="theme-trouble" data-column-theme="trouble" href="#theme-trouble">退職・ハラスメント</a>
+                    </div>
+                </nav>
+            </div>
+            <div class="column-result-heading">
+                <h2 id="column-list-title" class="column-results-title" tabindex="-1">すべてのコラム</h2>
+                <button id="clear-filters" type="button" hidden>条件を解除</button>
+            </div>
+            <p id="column-theme-status" role="status" aria-live="polite">18記事を新しい順に表示しています。</p>
+            <div class="column-empty" hidden>
+                <p>キーワードを短くするか、別のテーマを選んでください。</p>
+                <p>お困りの内容を相談したい方は、<a href="consulting.html#service-consultation-topics">労務相談で扱うテーマ</a>をご覧ください。</p>
+            </div>
 <div class="column-list" id="column-results">
 <a href="column-health-checkup-followup-2026.html" class="column-link" data-column-themes="health"><span class="column-link-category">労務の実務</span><span class="column-link-title">健康診断の事後措置とは？受けさせたあと会社がすること</span><span class="column-link-description">健康診断の事後措置は会社の義務です。異常の所見がある人は原則3か月以内に医師の意見を聴き、必要なら措置をとります。50人未満は地域産業保健センターを無料で使えます。</span><time class="column-link-date" datetime="2026-10-13">掲載日：2026年10月13日</time></a>
 <a href="column-hitachi-medico-nonrenewal-2026.html" class="column-link" data-column-themes="rules"><span class="column-link-category">判例から学ぶ</span><span class="column-link-title">「次は更新しません」で終われる？ パート・契約社員の雇止め</span><span class="column-link-description">2か月契約を5回更新した臨時員の雇止めを、最高裁は有効としました（日立メディコ事件）。更新が続いた人の雇止めの考え方と、労働条件通知書・予告など会社が見直す点をまとめました。</span><time class="column-link-date" datetime="2026-10-10">掲載日：2026年10月10日</time></a>
@@ -176,6 +202,6 @@
     </div>
 
 </footer>
-<script src="scripts/column-themes.js" defer></script>
+<script src="scripts/column-themes.js?v=column-search" defer></script>
 </body>
 </html>
