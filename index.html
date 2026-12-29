@@ -61,6 +61,8 @@
     </script>
 
     <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="home-consultation.css">
+    <script defer src="scripts/home-consultation.js"></script>
 
 </head>
 
@@ -116,9 +118,10 @@
         <h1>人が育ち、<br>長く働ける職場へ。</h1>
         <p class="lead">社員が定着しない。管理職が部下の育て方に悩んでいる。<br>社労士・中小企業診断士が、組織サーベイと管理職研修を通じて、職場の対話を支えます。</p>
         <div class="opening-actions">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" class="inquire" target="_blank" rel="noopener">お問い合わせ・ご相談</a>
-            <a class="text-link" href="first-consultation.html#consultation-flow">初めての方へ・ご相談の流れ</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" class="inquire form-action" target="_blank" rel="noopener">相談フォームを開く<span aria-hidden="true">↗</span><span class="action-note">（新しいタブで開きます）</span></a>
+            <a class="text-link" href="#consultation-guide">ご相談の流れ・費用を見る <span aria-hidden="true">↓</span></a>
         </div>
+        <p class="response-time">フォームへの回答は原則3日以内です。</p>
     </div>
     <div class="opening-image">
         <img src="images/hero_consultation.jpg" width="1600" height="900" alt="相談者と向き合い、話に耳を傾ける事務所代表" fetchpriority="high">
@@ -136,16 +139,19 @@
             <summary>採用した社員が、すぐに辞めてしまう</summary>
             <p>困ったときに誰に相談できるか、自分の仕事が認められていると感じるか。社員の回答から職場の状態を把握し、改善する点を一緒に決めます。</p>
             <a class="text-link" href="organization-icm.html">ICM組織サーベイの設問と使い方</a>
+            <a class="example-link" hidden href="#inquiry-example" data-example="retention">この悩みの相談文を見る <span aria-hidden="true">↓</span></a>
         </details>
         <details>
             <summary>管理職が、部下との面談に悩んでいる</summary>
             <p>部下が話しにくそうにするとき、どんな声をかけるか。管理職研修では、相手の立場や感情に目を向け、次の面談で試すことを考えます。</p>
             <a class="text-link" href="organization.html#organization-support-guide">管理職の育成と職場での実践</a>
+            <a class="example-link" hidden href="#inquiry-example" data-example="manager">この悩みの相談文を見る <span aria-hidden="true">↓</span></a>
         </details>
         <details>
             <summary>部署間の連携がうまくいかない</summary>
             <p>互いにどこまで任されていると思っているのか。カードを使った対話で、ふだん口にしづらい考えを共有し、役割分担を見直します。</p>
             <a class="text-link" href="organization-icm.html">対話を使った職場改善の進め方</a>
+            <a class="example-link" hidden href="#inquiry-example" data-example="team">この悩みの相談文を見る <span aria-hidden="true">↓</span></a>
         </details>
     </div>
 </section>
@@ -180,6 +186,33 @@
         <a href="business-plan.html"><strong>事業計画書作成支援</strong>会社のこれからを具体的な計画にしたい</a>
     </div>
     <a class="text-link" href="first-consultation.html#consultation-examples">何から相談すればよいか迷っている方へ</a>
+</section>
+
+
+<section id="consultation-guide" class="consultation-guide" aria-labelledby="guide-heading">
+    <div class="frame">
+        <p class="eyebrow" lang="en">First consultation</p>
+        <h2 id="guide-heading">ご相談の流れと費用</h2>
+        <ol class="guide-steps">
+            <li>
+                <h3>お困りごとを伝える</h3>
+                <p>フォームかお電話で、今気になっていることをお知らせください。資料がそろっていなくてもご相談いただけます。</p>
+            </li>
+            <li>
+                <h3>状況を一緒に整理する</h3>
+                <p>職場の状況やご希望を伺い、何から取り組むかを一緒に考えます。訪問・オンライン・メールで対応します。</p>
+            </li>
+            <li>
+                <h3>支援内容と費用を確認する</h3>
+                <p>必要な支援の範囲に応じて、進め方と費用をご案内します。説明を聞いてから依頼するかどうかを決められます。</p>
+            </li>
+        </ol>
+        <div class="guide-actions">
+            <a href="#contact" class="inquire">フォーム・電話で相談する <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#inquiry-example">相談文の例を見る</a>
+            <a class="text-link" href="first-consultation.html#consultation-flow">ご相談の流れを詳しく見る</a>
+        </div>
+    </div>
 </section>
 
 <section id="about" class="section representative-section">
@@ -372,9 +405,9 @@
 
 
         <div class="column-list">
+<a href="column-standard-remuneration-2026.html" class="column-link"><span class="column-link-category">法改正</span><span class="column-link-title">給料が急減した社員の標準報酬月額、早く下げる特例が1月から</span><span class="column-link-description">治療・育児・介護との両立で給料が急減した社員の標準報酬月額を、翌月から下げられる特例が2027年1月に始まります。対象、届出の期限、本人への説明の要点をまとめました。</span><time class="column-link-date" datetime="2026-12-29">掲載日：2026年12月29日</time></a>
 <a href="column-annual-paid-leave-2026.html" class="column-link"><span class="column-link-category">労務の実務</span><span class="column-link-title">有給休暇の年5日は義務。年度末までに何を確かめる？</span><span class="column-link-description">有給休暇の年5日の取得は会社の義務です。対象になる人、年度末までに確かめる3つのこと、5日の数え方、よくある誤解をまとめました。</span><time class="column-link-date" datetime="2026-12-28">掲載日：2026年12月28日</time></a>
 <a href="column-health-checkup-followup-2026.html" class="column-link"><span class="column-link-category">労務の実務</span><span class="column-link-title">健康診断の事後措置とは？受けさせたあと会社がすること</span><span class="column-link-description">健康診断の事後措置は会社の義務です。異常の所見がある人は原則3か月以内に医師の意見を聴き、必要なら措置をとります。50人未満は地域産業保健センターを無料で使えます。</span><time class="column-link-date" datetime="2026-10-13">掲載日：2026年10月13日</time></a>
-<a href="column-hitachi-medico-nonrenewal-2026.html" class="column-link"><span class="column-link-category">判例から学ぶ</span><span class="column-link-title">「次は更新しません」で終われる？ パート・契約社員の雇止め</span><span class="column-link-description">2か月契約を5回更新した臨時員の雇止めを、最高裁は有効としました（日立メディコ事件）。更新が続いた人の雇止めの考え方と、労働条件通知書・予告など会社が見直す点をまとめました。</span><time class="column-link-date" datetime="2026-10-10">掲載日：2026年10月10日</time></a>
 </div>
         <a href="columns.html" class="column-all-link">コラム一覧を見る</a>
 <nav class="home-column-themes" aria-labelledby="home-column-themes-title"><h3 id="home-column-themes-title">テーマ別に探す</h3><div class="home-column-theme-links"><a href="columns.html#theme-recruitment">採用・定着・組織づくり</a><a href="columns.html#theme-rules">就業規則・雇用契約・判例</a><a href="columns.html#theme-pay">賃金・社会保険</a><a href="columns.html#theme-health">健康・安全・労働時間</a><a href="columns.html#theme-trouble">退職・ハラスメント</a></div></nav>
@@ -409,6 +442,10 @@
             <a href="first-consultation.html#consultation-preparation">事前の準備</a>
         </nav>
         <div class="faq-list">
+            <details class="faq-item">
+                <summary>費用はいつ分かりますか？</summary>
+                <p>ご相談の内容と必要な支援の範囲を伺ってから、費用をご案内します。お問い合わせの時点で契約が決まることはありません。</p>
+            </details>
 
             <details class="faq-item">
                 <summary>相談したい内容が、まだはっきり決まっていなくても大丈夫ですか？</summary>
@@ -441,36 +478,48 @@
 
 </section>
 
-<section id="contact"
-         class="section contact-section">
-
-    <div class="container contact-inner">
-
-
-        <p class="section-label">
-            CONTACT
-        </p>
-
-
-        <h2>ご相談・お問い合わせ</h2>
-        <p>まずは、職場で気になっていることをお聞かせください。<br>状況を伺い、必要な支援と費用をご案内します。</p>
-        <div class="contact-details">
-<p>電話：<a href="tel:09087535684">090-8753-5684</a><br>受付時間：9:00〜18:00</p>
-<p>お問い合わせフォームは随時受け付けています。原則3日以内に回答します。</p>
-<p>訪問・オンライン・メールでのご相談に対応しています。茨木市を拠点に、大阪府を中心として、その他の地域への訪問もご相談いただけます。遠方への訪問は、別途交通費をお願いする場合があります。</p>
-</div>
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform"
-           class="button button-contact"
-           target="_blank"
-           rel="noopener">
-
-            相談フォームを開く
-
-        </a>
-
-
+<section id="contact" class="contact-section home-contact" aria-labelledby="home-contact-title">
+    <div class="frame contact-layout">
+        <div class="contact-options">
+            <p class="section-label" lang="en">Contact</p>
+            <h2 id="home-contact-title">ご相談・お問い合わせ</h2>
+            <p>気になることを一つお聞かせください。<br>訪問・オンライン・メールで対応します。</p>
+            <div class="contact-write">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" class="button button-contact form-action" target="_blank" rel="noopener">相談フォームを開く<span aria-hidden="true">↗</span><span class="action-note">（新しいタブで開きます）</span></a>
+                <p>随時受付・原則3日以内に回答します。</p>
+            </div>
+            <div class="contact-call">
+                <p>お電話でのご相談</p>
+                <a href="tel:09087535684">090-8753-5684</a>
+                <p>受付時間　9:00〜18:00</p>
+            </div>
+            <p class="visit-area">茨木市を拠点に、大阪府を中心として、その他の地域への訪問もご相談いただけます。遠方への訪問は、別途交通費をお願いする場合があります。</p>
+        </div>
+        <div class="inquiry-example" id="inquiry-example" tabindex="-1" aria-labelledby="example-heading" role="region">
+            <h3 id="example-heading">フォームに何を書けばいい？</h3>
+            <div class="example-picker" hidden>
+                <label for="example-topic">相談したい内容を選ぶ</label>
+                <select id="example-topic">
+                        <option value="retention" data-text="入社して間もない社員の退職が続いています。何から見直せばよいか相談したいです。">採用した社員の定着</option>
+                        <option value="manager" data-text="面談で部下にどう声をかければよいか、管理職が悩んでいます。職場で実践できる研修について相談したいです。">管理職の育成・部下との面談</option>
+                        <option value="team" data-text="部署をまたぐ仕事で、引き継ぎの漏れが続いています。役割分担や情報共有の方法を見直したいです。">部署間の連携</option>
+                        <option value="rules" data-text="就業規則を作ってから働き方が変わりました。今の職場に合わせて、どこを直す必要があるのか相談したいです。">就業規則の見直し</option>
+                        <option value="labor" data-text="休職中の社員から復職の希望がありました。会社が確認することや、面談の進め方を相談したいです。">日々の労務相談</option>
+                        <option value="payroll" data-text="入退社の手続きと毎月の給与計算に時間がかかっています。どこまでお願いできるか、費用とあわせて知りたいです。">入退社の手続き・給与計算</option>
+                        <option value="trouble" data-text="社内でハラスメントの相談を受けたときに備えて、窓口のつくり方と初動の手順を整理したいです。">ハラスメントの相談対応</option>
+                        <option value="other" data-text="職場のことで気になる点がいくつかあります。何から取り組むとよいか、一緒に整理していただけますか。">何から相談するか迷っている</option>
+                </select>
+            </div>
+            <p class="example-caption">相談文の例</p>
+            <p id="example-text" aria-live="polite">入社して間もない社員の退職が続いています。何から見直せばよいか相談したいです。</p>
+            <div class="copy-example" hidden>
+                <button type="button" id="copy-example"><span aria-hidden="true"></span>例文をコピー</button>
+                <span role="status" id="copy-status"></span>
+            </div>
+            <p class="example-privacy">状況に合わせて書き換えてください。従業員の氏名など、個人を特定できる情報は記入しないでください。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfccwSnDN9Rroisr5yQsyjhxCFmLSFeoVgrK_Ey2YTEnjUDzw/viewform" class="text-link form-action" target="_blank" rel="noopener">相談フォームを開く<span aria-hidden="true">↗</span><span class="action-note">（新しいタブで開きます）</span></a>
+        </div>
     </div>
-
 </section>
 
 <aside class="character-note">
