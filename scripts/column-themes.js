@@ -13,7 +13,7 @@
   const cards = Array.from(document.querySelectorAll('#column-results .column-link'), node => ({
     node,
     themes: node.dataset.columnThemes.split(/\s+/),
-    text: normalize(Array.from(node.querySelectorAll('span'), span => span.textContent).join(' '))
+    text: normalize([node.dataset.search || '', ...Array.from(node.querySelectorAll('span'), span => span.textContent)].join(' '))
   }));
   const filters = Array.from(finder.querySelectorAll('[data-column-theme]'), link => {
     const count = document.createElement('span');
